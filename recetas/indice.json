@@ -5,5 +5,6 @@
   {"slug": "banana-bread", "titulo": "Banana bread proteico", "categoria": "Postres", "tiempo": "40 min", "dificultad": "Fácil"},
   {"slug": "masa-pizza", "titulo": "Masa de pizza", "categoria": "Masas y bases", "tiempo": "35 min", "dificultad": "Fácil"},
   {"slug": "banana-bread-clasico", "titulo": "Banana bread clásico", "categoria": "Postres", "tiempo": "1 h 30 min", "dificultad": "Fácil"},
-  {"slug": "mona-de-pascua", "titulo": "Mona de Pascua", "categoria": "Postres", "tiempo": "1 h 30 min + nevera", "dificultad": "Media"}
+  {"slug": "mona-de-pascua", "titulo": "Mona de Pascua", "categoria": "Postres", "tiempo": "1 h 30 min + nevera", "dificultad": "Media"},
+  {"slug": "tortilla-patatas-chips", "titulo": "Tortilla de patatas chips (Ferran Adrià)", "categoria": "Platos principales", "tiempo": "10 min", "dificultad": "Fácil"}
 ]

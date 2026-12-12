@@ -1,0 +1,43 @@
+{
+  "titulo": "Tortilla de patatas chips (Ferran Adrià)",
+  "categoria": "Platos principales",
+  "tiempo": "10 min",
+  "dificultad": "Fácil",
+  "raciones": 2,
+  "descripcion": "La versión exprés de Ferran Adrià: tortilla de patatas hecha con patatas fritas de bolsa. Rápida y muy melosa por dentro.",
+  "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Tortilla_de_patata.jpg?width=960",
+  "imagen_fuente": "https://commons.wikimedia.org/wiki/File:Tortilla_de_patata.jpg",
+  "ingredientes": [
+    { "nombre": "Huevos", "cantidad": 6, "unidad": "", "nota": "unos 300 g" },
+    { "nombre": "Patatas fritas de bolsa (chips)", "cantidad": 80, "unidad": "g", "nota": "las normales, con sal" },
+    { "nombre": "Aceite de oliva", "cantidad": 1, "unidad": "cucharada" }
+  ],
+  "pasos": [
+    {
+      "texto": "Casca los huevos en un bol y bátelos con un tenedor moviéndolo de lado a lado (en horizontal), no en círculos, para que no entre mucho aire.",
+      "consejo": "No hace falta añadir sal: las patatas chips ya llevan."
+    },
+    {
+      "texto": "Echa las patatas chips al huevo, mézclalas un poco con una cuchara y déjalas reposar 1 minuto para que se ablanden y absorban el huevo.",
+      "consejo": "Si las patatas son muy grandes, aplástalas un poco con la mano antes de echarlas."
+    },
+    {
+      "texto": "Pon una sartén pequeña (de unos 20 cm) con el aceite a fuego medio-alto y espera 1–2 minutos a que esté bien caliente.",
+      "consejo": "La receta original pide el aceite a 180 ºC. Sin termómetro: está listo cuando el aceite se mueve como ondulado y, si dejas caer una gota de huevo, burbujea enseguida. Que no llegue a humear."
+    },
+    {
+      "texto": "Vierte la mezcla en la sartén y deja que se haga 1 minuto sin tocarla."
+    },
+    {
+      "texto": "Dale la vuelta: pon un plato llano más grande que la sartén encima, sujétalo, gira la sartén boca abajo con un gesto rápido y desliza la tortilla de nuevo a la sartén. Cocina 40 segundos.",
+      "consejo": "Hazlo encima del fregadero por si cae algo de huevo, y con decisión: el gesto rápido sale mejor."
+    },
+    {
+      "texto": "Vuelve a darle la vuelta y cocina unos 30–40 segundos más, y luego una última vuelta otros 30–40 segundos. En total son cuatro tandas en la sartén, dos por cada lado.",
+      "consejo": "Ajusta el tiempo a tu gusto: la gracia es que quede melosa por dentro. Si la quieres más hecha, alarga un poco cada tanda."
+    },
+    {
+      "texto": "Pásala a un plato y sírvela enseguida."
+    }
+  ]
+}
