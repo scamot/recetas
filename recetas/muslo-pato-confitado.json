@@ -1,0 +1,44 @@
+{
+  "titulo": "Muslo de pato confitado al horno",
+  "categoria": "Platos principales",
+  "tiempo": "1 h",
+  "dificultad": "Fácil",
+  "raciones": 3,
+  "descripcion": "Muslos de pato confitado ya cocinados (de los envasados, tipo Deluxe de Lidl): solo hay que calentarlos y dejar la piel crujiente.",
+  "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Anec_confitat.jpg?width=960",
+  "imagen_fuente": "https://commons.wikimedia.org/wiki/File:Anec_confitat.jpg",
+  "ingredientes": [
+    { "nombre": "Muslos de pato confitado envasados", "cantidad": 3, "unidad": "", "nota": "de unos 300 g cada uno, con su grasa" }
+  ],
+  "pasos": [
+    {
+      "texto": "Saca los muslos de la nevera 20–30 minutos antes de hornearlos."
+    },
+    {
+      "texto": "Pon las bolsas cerradas 5–10 minutos en agua caliente del grifo, para que la grasa se funda y el muslo salga sin romperse."
+    },
+    {
+      "texto": "Precalienta el horno a 200 ºC con calor arriba y abajo (180 ºC si usas ventilador).",
+      "consejo": "Si el envase indica otra temperatura, sigue la del envase."
+    },
+    {
+      "texto": "Abre las bolsas sobre un bol para recoger la grasa. Saca los muslos y seca bien la piel con papel de cocina.",
+      "consejo": "Secar bien la piel es la clave para que quede crujiente. No añadas sal ni aceite: ya llevan de sobra."
+    },
+    {
+      "texto": "Coloca los muslos en una bandeja con la piel hacia arriba, separados entre sí y sin tapar. Hornea 20–25 minutos, hasta que estén muy calientes por dentro, también junto al hueso.",
+      "consejo": "Si haces solo uno, suele bastar con 15–20 minutos."
+    },
+    {
+      "texto": "Si la piel no está crujiente, pon el grill 2–4 minutos.",
+      "consejo": "No te alejes del horno: se quema muy rápido."
+    },
+    {
+      "texto": "Deja reposar 3–5 minutos y sirve."
+    }
+  ],
+  "consejos": [
+    "Acompáñalo con algo ácido o dulce que corte la grasa: compota de manzana, salsa de naranja, frutos rojos o una ensalada con vinagreta.",
+    "Guarda la grasa colada en un bote en la nevera: aguanta unas semanas y va muy bien para asar patatas."
+  ]
+}

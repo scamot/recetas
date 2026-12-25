@@ -6,5 +6,6 @@
   {"slug": "masa-pizza", "titulo": "Masa de pizza", "categoria": "Masas y bases", "tiempo": "35 min", "dificultad": "Fácil"},
   {"slug": "banana-bread-clasico", "titulo": "Banana bread clásico", "categoria": "Postres", "tiempo": "1 h 30 min", "dificultad": "Fácil"},
   {"slug": "mona-de-pascua", "titulo": "Mona de Pascua", "categoria": "Postres", "tiempo": "1 h 30 min + nevera", "dificultad": "Media"},
-  {"slug": "tortilla-patatas-chips", "titulo": "Tortilla de patatas chips (Ferran Adrià)", "categoria": "Platos principales", "tiempo": "10 min", "dificultad": "Fácil"}
+  {"slug": "tortilla-patatas-chips", "titulo": "Tortilla de patatas chips (Ferran Adrià)", "categoria": "Platos principales", "tiempo": "10 min", "dificultad": "Fácil"},
+  {"slug": "muslo-pato-confitado", "titulo": "Muslo de pato confitado al horno", "categoria": "Platos principales", "tiempo": "1 h", "dificultad": "Fácil"}
 ]
